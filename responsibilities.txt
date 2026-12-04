@@ -1,0 +1,51 @@
+
+AERIAL PHOTOGRAPH/OVERHEAD SHOT
+Phase 1: Story & Planning
+Your job:
+Share the story idea, character personalities, tone (funny, dramatic, educational, etc.), and target YouTube format (long-form 16:9 or Shorts 9:16).
+Approve or tweak the script.
+My job:
+Turn your idea into a structured YouTube script, scene-by-scene shot list, and asset checklist (every character, expression, and background we need).
+
+
+Phase 2: Characters & Backgrounds
+Your job:
+Choose the art style and approve character/background designs before we rig anything.
+My job:
+Generate and organize the layered character parts (head, eyes, mouth shapes, torso, arms, legs) and scene backgrounds/props into clean folders ready for Moho 14 Pro.
+
+
+Phase 3: Rigging & Actions (Moho 14 Pro)
+Your job:
+Open Moho 14 Pro, load the character/run the Lua script I give you, visually inspect how joints bend on the canvas, and drop a screenshot if a joint or layer order needs fixing.
+Save the master rigged .moho character file once it looks right.
+My job:
+Write Moho Lua scripts to build the bone skeleton, bind layers, and create reusable Actions (idle, walk, wave, blink, head turn, Smart Bone dials), then adjust numbers whenever you spot an alignment issue.
+
+
+
+
+Phase 4: Scene-by-Scene Animation & Audio
+Your job:
+Record voiceovers (if using your own voice) or choose the voice style you want.
+Do quick visual checks/creative tweaks in Moho (like fine-tuning comedic timing or character placement on screen).
+Render/preview scenes (or let me trigger CLI batch renders with Moho.exe -r).
+My job:
+Write Lua helpers for repetitive scene work (camera moves, action timing, lip-sync setup, prop placement).
+Prep audio clips, sync sound effects, and manage scene files cleanly so nothing gets messy.
+
+
+
+Phase 5: Final YouTube Edit & Export
+Your job:
+Review the assembled rough cut and give final feedback on pacing, music volume, and thumbnail/title ideas.
+My job:
+Stitch all rendered scenes together with FFmpeg (no watermarks): transitions, music/SFX mixing, YouTube-friendly audio levels, subtitles/.srt captions, and crisp 1080p/4K MP4 export.
+Help create YouTube thumbnail assets, title ideas, and descriptions if you want them.
+Golden Rule So Neither of Us Gets Overwhelmed
+
+For your first episode, keep the scope tight:
+
+1–2 main characters, 1–2 backgrounds, and 30–90 seconds total runtime. Once we nail the pipeline on Episode 1, reusing those rigged characters for Episode 2, 3, and beyond becomes way faster.
+
+Whenever you're ready with your story, just send it over and we'll kick off Phase 1 (and set up a clean project folder for it)!
