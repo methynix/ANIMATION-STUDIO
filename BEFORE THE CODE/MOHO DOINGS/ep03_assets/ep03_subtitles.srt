@@ -1,0 +1,27 @@
+1
+00:00:02,000 --> 00:00:08,000
+Teacher: "Ayman, come show everyone how you solved that."
+
+2
+00:00:08,500 --> 00:00:14,000
+Ayman: "Alright, it's straightforward."
+
+3
+00:00:25,000 --> 00:00:32,000
+Friend: "My watch stopped and my phone is acting up again."
+
+4
+00:00:32,500 --> 00:00:39,000
+Ayman: "Let me check both—try this and see."
+
+5
+00:00:53,000 --> 00:00:59,000
+Announcer: "Best student in mathematics goes to..."
+
+6
+00:01:00,000 --> 00:01:08,000
+Ayman: "She earned it... even if it was just a few points."
+
+7
+00:01:20,000 --> 00:01:28,000
+Ayman: "Close on the score... on to the next chapter."
