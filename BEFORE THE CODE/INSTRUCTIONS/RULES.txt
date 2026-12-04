@@ -1,0 +1,133 @@
+================================================================================
+
+PROJECT: BEFORE THE CODE
+
+FILE: 01_PRODUCTION_BIBLE_AND_RULES.txt
+
+ROLE: Master Engineering Spec & Prompt Context for Local AI
+
+================================================================================
+
+
+
+1. TECHNICAL & FORMAT SPECIFICATIONS
+
+- Aspect Ratio: 9:16 Vertical (1080x1920 px, 24fps or 30fps)
+
+- Target Platforms: YouTube Shorts, Instagram Reels, TikTok
+
+- Episode Structure: 10 Standalone/Sequential Micro-Episodes (60–120 seconds each)
+
+- Pipeline Software: Moho 14 Pro (Rigging/Animation) + FFmpeg (Assembly/Audio/Captions)
+
+
+
+2. AUDIO & VISUAL STORYTELLING RULES (CRITICAL - DO NOT DEVIATE)
+
+- Rule A (Single Voice Track): There is ONLY ONE spoken voice in the entire video—an external AI Narrator telling the story in the background over an instrumental music bed.
+
+- Rule B (No Character Voice Acting): On-screen characters (Helen, Rose, Gasper, teachers, classmates) NEVER have individual voice audio tracks.
+
+- Rule C (Silent Lip-Sync + Subtitles): When characters speak to each other on screen, their mouths animate with lip-flaps while clear, color-coded or speaker-labeled subtitles appear at the bottom of the screen to show who is saying what.
+
+  * Example Visual/Audio Beat:
+
+    - [Narrator VO]: "In the village of Redwater, there lived a girl called Helen..."
+
+    - [Instrumental Bed]: Soft, warm Afro-ambient / lo-fi storytelling beat.
+
+    - [Screen Action]: Helen approaches Rose; Helen's lips move.
+
+    - [Subtitle]: Helen: "Hello, Mom."
+
+    - [Screen Action]: Rose turns, holding her khanga; Rose's lips move.
+
+    - [Subtitle]: Mom: "Go wash the utensils."
+
+- Rule D (Visual Pacing): Every 3–5 seconds must feature a visual change (camera push/pan, expression shift, prop interaction, or cut) optimized for vertical mobile retention.
+
+
+
+3. TONE & VISUAL DIRECTION
+
+- Tone: Relatable, witty, heartfelt, and inspiring—blending everyday Tanzanian slice-of-life humor with authentic nerd/programmer obsession.
+
+- Art Style: Clean, expressive 2D vector rig aesthetic tailored for Moho 14 Pro (bold silhouettes, readable facial expressions on mobile screens, warm village earth tones contrasting with cool glowing tech screens).
+
+- Safe Zones (9:16): Keep all character faces in the upper-middle 60% of the frame; keep character dialogue subtitles cleanly positioned above the bottom social-media UI overlay zone (approx. 20% from bottom edge).
+
+
+
+4. CHARACTER PROFILES & VISUAL DESIGNS
+
+
+
+[CHARACTER 01: HELEN]
+
+- Role: Protagonist
+
+- Age Progression: Child/Grade 7 (Ep 1–2) -> Teen/O-Level & A-Level (Ep 3–7) -> Young Adult/University (Ep 8–10)
+
+- Signature Look:
+
+  * Hair: Two-tone black and brown dreads tied up in a high ponytail.
+
+  * Wardrobe: Oversized hoodies and tracksuits (signature "bad girl programmer" uniform; school uniform variations only when required in O-Level/A-Level scenes, keeping her signature ponytail dreads).
+
+- Personality: Rebellious against chores, fiercely curious, quietly confident in math/logic, easily obsessed (watches, GTA: Vice City, dancing, C++, coding), self-critical despite high achievement, camera-shy until the finale.
+
+
+
+[CHARACTER 02: ROSE (MOM)]
+
+- Role: Helen's Mother / Grounding Force
+
+- Appearance: Traditional, warm, hardworking Tanzanian woman; wears a colorful patterned khanga and headscarf.
+
+- Personality: Practical, loving, no-nonsense about household chores, supportive of Helen's education when it matters most (buying the Dell Latitude 7490).
+
+
+
+[CHARACTER 03: GASPER (BROTHER) - Supporting]
+
+- Role: Older Brother / Catalyst
+
+- Appearance: Casual smart-casual streetwear.
+
+- Personality: Observant and supportive; rewards Helen's academic milestones with her first two laptops.
+
+
+
+[CHARACTER 04: BACKGROUND / SECONDARY CAST]
+
+- Classmates (Primary, O-Level, A-Level): Bring broken watches, phones, and math problems to Helen.
+
+- O-Level Math Teacher: Enthusiastic teacher who favors Helen in class.
+
+- AI Chatbots (Ep 7–8): Visualized as sleek glowing chat bubbles / holographic companions rather than human actors.
+
+
+
+5. EPISODE MAP (10-EPISODE SERIES)
+
+- Ep 1: Redwater & The Tech Spark (Chores vs. village cinema tech, math & watch-fixing)
+
+- Ep 2: Brother Gasper's Used Laptop (Grade 7 gift, MS Paint, shortcuts, GTA: Vice City obsession)
+
+- Ep 3: O-Level & The Watch Doctor (Teacher favoritism, holiday phone fixes, narrowly missing #1 math award)
+
+- Ep 4: The Mirror Dance Obsession (Second laptop, bedroom mirror dance studio, forgetting tech)
+
+- Ep 5: First in the New Combination (A-Level orientation, first & only student in Physics-Math-Computer)
+
+- Ep 6: Terminal Shock & The Java Myth (Discovering programming, C++ obsession, black terminal confusion, Java gaming myth)
+
+- Ep 7: Scholarship Grind & Lenovo + AI (Presidential scholarship win, VS Code, befriending AI chatbots)
+
+- Ep 8: Four Languages & The Crash (OOP confusion, parallel Python/Java/JS/C++ burnout, broken Lenovo)
+
+- Ep 9: Dell Latitude 7490 & Uni Day One ("God mode" laptop upgrade, Software Engineering admission, Day-1 diary)
+
+- Ep 10: Code Non-Stop & Facing the Camera (Full-stack grind, uni fame vs. imposter syndrome, overcoming camera fear)
+
+================================================================================

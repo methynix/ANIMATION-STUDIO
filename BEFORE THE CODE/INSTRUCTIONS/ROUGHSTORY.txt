@@ -1,0 +1,65 @@
+================================================================================
+
+PROJECT: BEFORE THE CODE
+
+FILE: 00_MASTER_ROUGH_STORY.txt
+
+PURPOSE: Complete uncategorized narrative reference for AI ingestion
+
+================================================================================
+
+
+
+The story takes place in a village in Tanzania called Redwater, where a young girl named Helen lives with her mother, Rose. Helen has two-tone black and brown ponytail dreads, wears hoodies and tracksuits, and has a rebellious, curious "bad girl" programmer vibe. Her mother, Rose, is a traditional, hardworking African woman often seen wearing a khanga.
+
+
+
+The story begins in Redwater with Rose fetching water in her khanga. Helen hates doing household chores and constantly avoids them. Instead, she spends her pocket money at the local village cinema just to watch ongoing tech events and showcases. Even though Helen does not yet know what "hardware" or "software" actually are—she only knows it is "tech"—she has a deep passion to one day own her own company where she builds hardware from scratch, writes software from scratch inside that hardware, and assembles complete systems together.
+
+
+
+At school, Helen is naturally gifted and very bright in mathematics, though she does not think of herself as a genius; she assumes it is just because she practices consistently. Because of her reputation, classmates come to her for only two things: first, when they are stuck on a math problem, and second, when their watches break. They simply assume she can fix broken watches—and somehow, without knowing why, she always manages to fix them.
+
+
+
+As Helen grows older, she knows she wants to be a "techie" person, even if she does not know what specific career that means yet. When she graduates from Grade 7, she asks for a laptop as a graduation gift because she is completely obsessed with computers. Her brother, Gasper, gives her a used laptop. Helen loves it, though she still has no idea what programming is. She explores every built-in tool: opening MS Paint, practicing Microsoft Office, learning how to type fast, memorizing PC shortcuts, playing music, and playing as many games as possible. She becomes obsessed with GTA: Vice City, playing it constantly and treating the in-game missions like her own real-life missions. Sometimes she stays awake late at night thinking about how to beat a mission, and eventually she finishes the entire storyline.
+
+
+
+Helen moves on to O-Level secondary school, where she continues excelling in math and develops a love for science. Her math teacher notices her talent and favors her openly in class, calling on her more often than others—something Helen treats as completely normal. During school holidays, friends come to her whenever their phones have issues, asking her to fix them or give advice. Back at school, students still bring her broken watches, and she keeps fixing them successfully. At O-Level graduation, when awards are announced for the best student in mathematics, another girl wins. Helen feels disappointed—not because the winner didn't deserve it, but because Helen was right at her level and only missed first place by a few points.
+
+
+
+Life moves forward, and because of her strong national exam results, Helen's brother buys her another laptop. Helen has not lost her interest in tech, though she still does not know how the tech world actually works or what real developers do with a computer. Around this time, her lifelong obsession with dancing takes over. She has always wanted to become a great dancer—not as a career, just pure fun. She turns her bedroom into a personal dance studio, playing music on her laptop and recording herself on her phone while watching her reflection in the mirror. At first, her movements feel heavy and awkward, but day by day she improves until her moves look sharp and effortless. She starts admiring herself in the mirror and becomes so obsessed with dancing every single day that she completely forgets about tech for a while.
+
+
+
+Then comes Advanced Level (A-Level) high school. Entering a new school without an established identity yet, Helen attends orientation where a brand-new subject combination is introduced: Physics, Mathematics, and Computer Science (PMC). Helen thinks, "Why not give it a go? I've always been obsessed with computers, I'm good at math, and I'm not bad at physics." She signs up and becomes the very first student ever registered in that combination—starting off as the only student in it.
+
+
+
+In A-Level, Helen stays sharp in math and gets solid grades, studying relentlessly day after day because she genuinely enjoys the challenge. More than seven months into school, she is finally introduced to a concept called "programming." Helen is shocked, amazed, and astonished, wondering, "Why haven't I known about this for so long? This could have been my thing all along!"
+
+
+
+She starts learning JavaScript first as a web language, but the curriculum quickly shifts to C++, and Helen becomes obsessed with C++. She practices relentlessly and grasps the logic, yet a deeper question bothers her: "I give the program input and it gives me output... but why doesn't this look like the real-world apps we use every day like WhatsApp or Instagram? Why is everything running inside a black terminal?" Remembering how mobile games from her childhood always flashed a "Java" icon when launching, she assumes Java is the language used to make games. Wanting to build games too, she starts learning Java on the side, though Java's heavy syntax frustrates her. Realizing she also has math, physics, and computer theory exams to pass in order to win a presidential scholarship, she pauses her deep coding rabbit holes and locks in on exam prep. Her discipline pays off: she earns a strong GPA, wins the presidential scholarship, and takes first place as the best student in Computer Science in her class (finishing second in math again, which she happily accepts since she won Computer).
+
+
+
+Immediately after A-Level, Helen is determined to pursue programming. Using her Lenovo laptop, she discovers Visual Studio Code for the first time—a huge upgrade from high school, where HTML and JavaScript had to be handwritten in notebooks and C++ was written in Embarcadero C++. Around this time, AI chatbots launch publicly. Astonished by how AI works, Helen makes AI chatbots her daily study partners and "friends" since she has no human mentor.
+
+
+
+Continuing C++, she hits a wall with Object-Oriented Programming (OOP), confused about why OOP concepts even exist. Next, she makes an ambitious but exhausting decision: she picks four languages at once—Python, Java, JavaScript, and C++—and tries to learn them systematically in parallel. Whenever she learns `if/else` statements, she writes them in Java, Python, JS, and C++; when she learns `for` loops, she repeats all four. After days of doing this, she burns out completely, her consistency drops, and her Lenovo laptop breaks down, forcing her to stop coding for about a month.
+
+
+
+Her mother then buys her a new laptop: a Dell Latitude 7490 with 16GB RAM, a 512GB SSD, and a 2.6GHz processor. Having never owned such a powerful machine, Helen feels like a god. Even with the new laptop, however, she codes only little by little with low consistency, sometimes skipping days entirely.
+
+
+
+Everything changes when Helen is admitted to a specialized university college dedicated to computing and chooses Software Engineering. From Day 1 at university, Helen never rests when it comes to programming. On her very first day, she sits down and writes out all her goals in a diary from Year 1 to her final year—mapping every technology and skill she wants to master. Immediately, she dives into HTML, CSS, and JavaScript, progressing to React and Node.js, alongside diary goals covering SQL and MongoDB databases, Microsoft Excel, video editing, and graphic design.
+
+
+
+Eventually, Helen becomes well-known across the entire university as a standout female programmer. Yet internally, she still feels like she isn't good enough, driving her to keep learning nonstop. Though initially shy and afraid of being on camera, she finally pushes past her fear and begins sharing and advertising her work on social media—where this chapter of her story concludes.

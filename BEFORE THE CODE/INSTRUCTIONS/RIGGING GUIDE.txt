@@ -1,0 +1,96 @@
+TITLE: PHASE 2 & 3 — MOHO 14 PRO VECTOR DRAWING & RIGGING GUIDE (EPISODE 1 SCOPE)
+FORMAT: 9:16 Vertical (1080x1920), 24 or 30 fps
+SOFTWARE: Moho 14 Pro + Moho Lua Scripting
+
+====================================================================
+1. STRICT SCOPE LOCK (NO UNREQUESTED EXTRAS)
+====================================================================
+For Episode 1 ("Redwater & The Tech Spark"), ONLY vector-draw and rig these
+two characters using their reference images in `references/`:
+1. `helen_young` (from `references/helen_young.png`)
+   - Young girl (Grade 7 / O-Level era), light-brown skin, not overly girly
+     and not tomboyish, black and brown two-tone dreadlocks in a high
+     ponytail, wearing a hoodie and matching tracksuit pants/sneakers.
+2. `mom_rose` (from `references/mom_rose.png`)
+   - Normal East African mother, medium build (not too heavy, not too thin),
+     warm calm expression, hair neatly tied back (not braided), plain
+     everyday long house dress (not vitenge/kitenge, not overly local).
+
+DO NOT generate or rig:
+- Gasper (save for Episode 2)
+- Helen (Middle) or Helen (Old) (save for later episodes)
+- Extra outfits, seasonal variants, or unrequested props unless needed
+  for a listed Episode 1 action.
+
+====================================================================
+2. CLEAN DRAWING & LAYER SETUP (MOHO BEST PRACTICES)
+====================================================================
+- Symmetrical & Centered Art:
+  - Build initial character art centered at X = 0.0 on the origin.
+  - Add extra vector points along bending areas (shoulders, elbows, knees,
+    hips, torso, ponytail/dreads) so curves bend smoothly without collapsing.
+- Separated & Masked Layers Inside a Bone Layer:
+  - Organize each character inside a master Bone Layer with clear sub-groups:
+    - `Head_Group` (head shape, ears, eyes/eyelids, eyebrows, nose,
+      `Mouth_Switch` layer, hair/ponytail dreads)
+    - `Torso_Group` (hoodie/dress torso shape + masked shading/detail layers)
+    - `Arms_Group` (upper arm, forearm, hand per side — front/back orderable)
+    - `Legs_Group` (thigh, shin, foot per side — front/back orderable)
+  - Use Moho layer masking so shirt/dress patterns, highlights, or shadows
+    stay strictly inside their parent body or garment shapes.
+- Consistent Point Counts:
+  - Keep matching or compatible point counts across switch states and turn
+    states so morphing/interpolation never causes sudden point jumps.
+
+====================================================================
+3. BONE HIERARCHY & IK / TARGET CONTROLS
+====================================================================
+- Root & Parent Chain:
+  - `Root` bone at ground level for global movement and position.
+  - Parent `Pelvis` / `Torso` to `Root`.
+  - Parent `Neck` -> `Head` -> `Ponytail_Dreads` (and `Hair_Tie` for Mom)
+    to `Torso`.
+  - Parent `Arm_L` / `Arm_R` to `Torso`, and `Leg_L` / `Leg_R` to `Pelvis`.
+- IK & Target Bones:
+  - Use Inverse Kinematics (IK) on limbs where natural ground or object
+    contact is needed, paired with unparented Target/Control bones (bone
+    strength = 0) so feet stay planted while `Root` or `Torso` moves.
+- Shy Bones & Constraints:
+  - Mark utility/target/control bones as Shy Bones so the animation
+    workspace stays clean.
+  - Add sensible angle constraints or bone dynamics (light follow-through
+    on Helen's ponytail dreads or Mom's tied hair/skirt hem) without
+    wild oscillation.
+
+====================================================================
+4. BINDING, SMART BONE DIALS & REUSABLE ACTIONS
+====================================================================
+- Targeted Binding:
+  - Combine flexi-binding, layer binding, and point binding cleanly.
+  - Use "Use Selected Bones for Flexi-Binding" on limbs and torso so nearby
+    parts (such as an arm or ponytail) do not accidentally pull or distort
+    adjacent shapes.
+- Smart Bone Dials:
+  - Create Smart Bone dials for:
+    - Head turn (Left / Center / Right, including 3/4 intermediate angles)
+    - Body/hips turn or 3/4 shift where needed
+    - Joint bend corrections (elbow and knee smooth bend)
+    - Key facial expressions (neutral, focused/curious, surprised,
+      annoyed/exasperated, warm/calm)
+- Reusable Actions Required on Each Rig:
+  - `idle_breathing`: subtle chest/shoulder rise-and-fall + micro-sway
+  - `walk_cycle`: looping walk cycle aligned to `Root` / foot targets
+  - `talk_lip_flap`: looping/timed mouth open-close (`Mouth_Switch`) for
+    silent dialogue while subtitles display what is said (no character
+    voice audio tracks; background narrator + instrumental carry audio)
+  - `head_turn_34`: clean transition to 3/4 view
+  - `gesture_point_or_fix`: simple arm/hand gesture (e.g., pointing at math
+    work / inspecting a watch for Helen; gesturing chores/water for Mom)
+
+====================================================================
+5. STRESS TESTING BEFORE ENVIRONMENTS
+====================================================================
+- Test extreme poses, wide arm/leg extensions, head turns, and `walk_cycle`
+  + `talk_lip_flap` on the timeline.
+- Verify zero unwanted pinching, zero detached/floating parts, and clean
+  layer ordering before moving to Episode 1 environments and scenes.

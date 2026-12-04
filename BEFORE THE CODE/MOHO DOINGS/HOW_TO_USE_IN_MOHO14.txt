@@ -1,0 +1,45 @@
+======================================================================
+BEFORE THE CODE — HOW TO OPEN RIGS & RUN LUA SCRIPTS IN MOHO 14 PRO
+======================================================================
+
+1. YOUR TWO PRE-RIGGED EPISODE 1 CHARACTERS ARE ALREADY READY:
+   - helen_young.moho
+   - mom_rose.moho
+
+   You do NOT need to run any setup script to build them—just double-click
+   either .moho file (or open it via File > Open in Moho 14 Pro).
+
+2. WHERE TO FIND & USE THEIR SMART BONES AND ACTIONS IN MOHO 14 PRO:
+   - Select the top Bone Layer (`helen_young` or `mom_rose`) in the Layers panel.
+   - Smart Bone Dials (on the right side of the canvas):
+     * SB_Head_Turn  (rotate left/right for 3/4 head turns)
+     * SB_Body_Turn  (rotate for subtle 3/4 torso shift)
+     * SB_Blink      (rotate down to blink eyes)
+     * SB_Expression (rotate for focused/curious vs. annoyed/warm brows)
+   - Reusable Actions (Window > Actions):
+     * idle_breathing
+     * walk_cycle
+     * talk_lip_flap
+     * head_turn_34
+     * gesture_point_or_fix
+     To drop an Action onto your timeline: move to any frame > 0, open
+     Window > Actions, select an Action, and click "Insert Copy" (or
+     "Insert Reference").
+   - Mouth_Switch (inside Head_Group):
+     Right-click `Mouth_Switch` on the timeline to pick mouth shapes
+     (`closed_smile`, `closed_neutral`, `open_ah`, `open_eh`, `open_oh`,
+      `smirk_annoyed` / `firm_chore`).
+
+3. WHERE & HOW TO RUN LUA SCRIPTS IN MOHO 14 PRO (IF YOU EVER NEED TO):
+   Moho 14 runs custom scripts from the top "Scripts" menu using your
+   Custom Content Folder:
+   1) Open Moho 14 Pro.
+   2) Click File > Open Custom Content Folder
+      (or Edit > Preferences > General > Custom Content Folder -> Reveal).
+   3) Inside that folder, open `Scripts` -> `Menu` (create them if missing).
+      Optionally create a subfolder like `Scripts\Menu\BeforeTheCode\`.
+   4) Copy any `.lua` file from `MOHO DOINGS\scripts\` (such as
+      `btc_reset_pose.lua`) into that folder.
+   5) Restart Moho 14 Pro (or press Ctrl+Alt+Shift+L to reload scripts).
+   6) Look in the top menu bar under `Scripts > BeforeTheCode` and click
+      the script name to run it!

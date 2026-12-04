@@ -1,0 +1,112 @@
+THISNIS EPISODE3
+TITLE: EPISODE 03 — O-LEVEL, WATCH FIXES & THE MATH AWARD
+TARGET RUNTIME: ~85–100 seconds (within 60–120s target range)
+ASPECT RATIO: 9:16 Vertical (1080x1920)
+AUDIO ARCHITECTURE:
+  - Background Instrumental Bed (continuous, calm/relatable level)
+  - Single AI Narrator Voiceover (explains story beats)
+  - Silent Characters: NO character voice tracks. Characters move lips
+    (`talk_lip_flap`) with simple, plain dialogue subtitles near the
+    bottom (no glowing boxes, no neon borders, no fancy UI cards).
+
+====================================================================
+PART A: CHARACTERS & ENVIRONMENTS FOR EPISODE 3
+====================================================================
+Characters:
+  - `ayman_young` (reuse existing rig; O-Level boy, light-brown skin,
+    black & brown two-tone dreads in a ponytail, hoodie & tracksuit or
+    simple everyday school/casual look matching his established style)
+  - Optional simple/sketched background characters (do NOT over-rig):
+    - Math teacher (pointing to board / calling on Ayman)
+    - Friends / classmates (handing over broken watches or phones,
+      simple sketched/human-drawn background figures)
+    - Award winner girl & crowd (at graduation)
+
+Environments (keep simple, human-drawn, 2–3 9:16 backgrounds with depth):
+  1. `ENV_06_OLEVEL_CLASSROOM`:
+     - Simple O-Level classroom with chalkboard, desks/benches, and
+       normal hand-drawn wall/window details.
+  2. `ENV_07_HOLIDAY_HANGOUT_OR_BENCH`:
+     - Simple neighborhood/yard or school bench spot where friends bring
+       broken watches and tricky phone issues.
+  3. `ENV_08_GRADUATION_HALL_OR_YARD`:
+     - Simple school graduation gathering area with normal hand-drawn
+       banners/chairs and sketched crowd figures.
+
+====================================================================
+PART B: SCENE-BY-SCENE BREAKDOWN (EPISODE 3)
+====================================================================
+
+--- SCENE 1 (0:00 - 0:24 | ~24s) ---
+Environment: `ENV_06_OLEVEL_CLASSROOM`
+Characters: `ayman_young`, Math Teacher (simple/sketched), classmates
+Active Character Actions (NO static standing):
+  - Math Teacher writes on the chalkboard, turns, and points directly
+    toward Ayman's desk while other students look over.
+  - Ayman sits up, flips open his notebook, writes an answer quickly,
+    and raises a hand or nods calmly—treating the teacher's extra
+    attention/favoritism as completely normal.
+  - Background classmates shift in their seats and whisper quietly.
+Subtitles (simple, plain text):
+  - Teacher: "Ayman, come show everyone how you solved that."
+  - Ayman: "Alright, it's straightforward."
+Narrator VO:
+  - "In O-Level, Ayman stayed strong in math and enjoyed science. His
+    math teacher clearly favored him—calling on him more than anyone
+    else—though Ayman just treated it like a normal day in class."
+
+--- SCENE 2 (0:24 - 0:52 | ~28s) ---
+Environment: `ENV_07_HOLIDAY_HANGOUT_OR_BENCH`
+Characters: `ayman_young`, friends/classmates (simple/sketched)
+Active Character Actions:
+  - During school and holidays, friends walk up holding broken wristwatches
+    and phones with glitches/issues.
+  - Ayman takes a broken watch, tilts it toward the light, uses small
+    motions with his fingers to check/adjust it, and hands it back ticking;
+    he also taps/inspects a friend's phone and gives practical advice.
+  - Friends react with relieved smiles and nod as they walk off.
+Subtitles (simple, plain text):
+  - Friend: "My watch stopped and my phone is acting up again."
+  - Ayman: "Let me check both—try this and see."
+Narrator VO:
+  - "Nothing crazy happened in O-Level, just steady days. At school,
+    classmates brought him broken watches and he somehow got them right,
+    while friends hit him up during holidays whenever their phones acted up."
+
+--- SCENE 3 (0:52 - 1:18 | ~26s) ---
+Environment: `ENV_08_GRADUATION_HALL_OR_YARD`
+Characters: `ayman_young`, classmate girl (simple/sketched), crowd
+Active Character Actions:
+  - Graduation ceremony is underway with sketched students and families
+    sitting/clapping in the background.
+  - Someone steps up to receive the best student in math award while
+    Ayman sits watching, clapping politely with a tight, honest look of
+    disappointment.
+  - Show Ayman's reaction clearly: he isn't bitter that she won—she earned
+    it—he just feels the sting of being right on her level and missing out
+    by a few points.
+Subtitles (simple, plain text):
+  - Announcer: "Best student in mathematics goes to..."
+  - Ayman: "She earned it... even if it was just a few points."
+Narrator VO:
+  - "At graduation, they announced the top student in math and gave the
+    award to another girl. Ayman felt disappointed—not because she didn't
+    deserve it, but because he was just as good and lost by a few points."
+
+--- SCENE 4 (1:18 - 1:36 | ~18s) ---
+Environment: `ENV_07_HOLIDAY_HANGOUT_OR_BENCH` (or `ENV_08_GRADUATION_HALL_OR_YARD`)
+Characters: `ayman_young`
+Active Character Actions:
+  - Ayman walks along the path/yard after the ceremony, kicking a small
+    stone or adjusting his sleeve, shaking off the near-miss without
+    losing his curiosity.
+  - He pauses, looks ahead thoughtfully, and starts walking forward
+    toward his next chapter (getting another laptop from his brother after
+    national exam results and diving into dancing).
+Subtitles (simple, plain text):
+  - Ayman: "Close on the score... on to the next chapter."
+Narrator VO:
+  - "Life kept moving forward. With national exams behind him, another
+    laptop from his brother was on the way—and a whole new obsession with
+    dancing was about to take over."
+HOW SHOULD I PROMPT IT?

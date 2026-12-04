@@ -1,0 +1,96 @@
+TITLE: EPISODE 04 — THE NEW LAPTOP & THE MIRROR DANCE OBSESSION
+TARGET RUNTIME: ~85–105 seconds (within 60–120s target range)
+ASPECT RATIO: 9:16 Vertical (1080x1920)
+AUDIO ARCHITECTURE:
+  - Background Instrumental Bed (continuous, natural level)
+  - Single AI Narrator Voiceover (explains story beats)
+  - Silent Characters: NO character voice tracks. Characters move lips
+    (`talk_lip_flap`) with simple, plain dialogue subtitles near the
+    bottom (no glowing boxes, no neon borders, no fancy UI cards).
+
+====================================================================
+PART A: CHARACTERS & ENVIRONMENTS FOR EPISODE 04
+====================================================================
+Characters:
+  - `ayman_young` (reuse/update existing rig; post-O-Level / pre-A-Level
+    boy, light-brown skin, black & brown two-tone dreads in a ponytail,
+    hoodie & tracksuit/casual wear)
+  - `gasper` (reuse rig from Episode 2; athletic/gym-built brother,
+    medium skin tone, bald shaved head, neat short beard, casual clothes)
+  - Optional simple/sketched background details only if needed.
+
+Environments (2 simple 9:16 backgrounds with depth layers):
+  1. `ENV_09_HOME_HANDOFF_SPOT`:
+     - Simple home/living area where Gasper hands Ayman another laptop
+       after good national exam results.
+  2. `ENV_10_AYMAN_ROOM_MIRROR_DESK`:
+     - Ayman's bedroom/room with a desk + laptop playing music and a
+       wall mirror where Ayman practices dancing and records with a phone.
+
+====================================================================
+PART B: SCENE-BY-SCENE BREAKDOWN (EPISODE 04)
+====================================================================
+
+--- SCENE 1 (0:00 - 0:22 | ~22s) ---
+Environment: `ENV_09_HOME_HANDOFF_SPOT`
+Characters: `ayman_young`, `gasper`
+Active Character Actions:
+  - Gasper walks in with a laptop and hands it to Ayman as a reward
+    for solid O-Level national exam results.
+  - Ayman takes the laptop, turns it over in his hands, opens the lid,
+    and looks curious—still wanting tech, yet unsure what to actually
+    build or do with it next.
+Subtitles (simple, plain text):
+  - Gasper: "Good work on your exams—here's another laptop."
+  - Ayman: "Thanks bro! Now I just need to figure out what to do with it."
+Narrator VO:
+  - "After O-Level national exams, Ayman's brother bought him another
+    laptop for his good results. Ayman still cared about tech, but he
+    didn't really know how it worked yet or what to do on the machine."
+
+--- SCENE 2 (0:22 - 0:52 | ~30s) ---
+Environment: `ENV_10_AYMAN_ROOM_MIRROR_DESK`
+Characters: `ayman_young`
+Active Character Actions:
+  - Ayman sets music playing on the laptop, props up his phone to
+    record, and starts dancing in front of the mirror for pure fun.
+  - Early beats show Ayman's body feeling stiff/heavy and awkward on
+    certain moves, followed by time-passing beats where his steps get
+    cleaner, smoother, and more confident.
+Subtitles (simple, plain text):
+  - Ayman: "Let's test this beat... okay, a bit stiff—run it back."
+Narrator VO:
+  - "What Ayman really loved all along was dancing—not for a career,
+    just for the fun of it. He played music on his PC, recorded himself
+    on his phone in front of the mirror, and went from feeling heavy at
+    first to hitting moves cleanly day after day."
+
+--- SCENE 3 (0:52 - 1:18 | ~26s) ---
+Environment: `ENV_10_AYMAN_ROOM_MIRROR_DESK`
+Characters: `ayman_young`
+Active Character Actions:
+  - Ayman practices daily in front of the mirror, admiring his own
+    improved rhythm and grooves while tech sits untouched on the desk.
+  - Show the humorous shift: Ayman is so locked into dancing every day
+    that he barely thinks about tech anymore.
+Subtitles (simple, plain text):
+  - Ayman: "Okay, that step actually looked clean."
+Narrator VO:
+  - "As his moves improved, Ayman started admiring himself in the
+    mirror and got so obsessed with dancing that he danced every day—
+    forgetting about tech for a while."
+
+--- SCENE 4 (1:18 - 1:38 | ~20s) ---
+Environment: `ENV_10_AYMAN_ROOM_MIRROR_DESK`
+Characters: `ayman_young`
+Active Character Actions:
+  - Ayman catches his breath, glances toward his bag/desk as A-Level
+    approaches, and gets ready for a new school environment.
+  - Sets up Episode 5: moving to a new school for A-Level and signing up
+    as the very first student in Physics, Math, and Computer.
+Subtitles (simple, plain text):
+  - Ayman: "Fun's over for now—time for A-Level at a new school."
+Narrator VO:
+  - "Soon it was time for Advanced Level at a new school, where Ayman
+    had no reputation yet—until orientation introduced a brand-new
+    combination of Physics, Math, and Computer."

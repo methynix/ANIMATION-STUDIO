@@ -1,0 +1,18 @@
+STOP & READ CAREFULLY — DO NOT REPEAT THESE MISTAKES
+
+We are making a grounded, relatable real-life story animation ("Before the Code", now featuring Ayman as a boy, his brother Gasper, and Mom Rose) in vertical 9:16 format with a background narrator, instrumental music, and silent character lip-flap + simple subtitles.
+
+Your previous outputs had major red flags that we DO NOT want again:
+
+1. NO "AI SLOP" / NO FANCY TECHY OR SCI-FI UI:
+   - Do NOT make glowing boxes, neon borders, futuristic HUDs, or overly polished/AI-looking text banners and diagrams.
+   - Keep text, labels, and diagrams very normal, simple, and grounded in real life—never sci-fi or over-designed.
+
+2. HUMAN-DRAWN FEEL (NOT OVER-POLISHED / NOT CLIP-ART PERFECT):
+   - Drawings, certificates, props, and backgrounds should feel like they were drawn by a human—slightly imperfect, natural, everyday hand-drawn/vector feel, not sterile stock/AI templates.
+   - Keep subtitles VERY NORMAL and simple (plain, clean subtitle text near the bottom—NO glowing boxes, NO fancy colored cards/frames around dialogue).
+
+3. NO STATIC "CAMERA-STARING" CHARACTERS:
+   - Just because there is a background narrator does NOT mean characters should stand frozen or stare at the camera doing nothing.
+   - Every character must have clear physical actions and movement in the scene (e.g., Ayman and Gasper talking and passing the used laptop, Ayman reacting/celebrating Grade 7 graduation, people/friends/family in the background doing simple everyday movement or sketched background figures, Ayman typing/playing/reacting).
+   - Every scene I give you will specify what characters are actively doing—follow those actions closely instead of leaving characters idle/static.

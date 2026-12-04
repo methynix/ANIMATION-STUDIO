@@ -1,0 +1,99 @@
+TITLE: EPISODE 01 — REDWATER & THE TECH SPARK (SCENES & ENVIRONMENTS)
+TARGET RUNTIME: ~80–95 seconds (within 60–120s target range)
+ASPECT RATIO: 9:16 Vertical (1080x1920)
+AUDIO ARCHITECTURE:
+  - Background Instrumental Bed (continuous, low-to-mid level)
+  - Single AI Narrator Voiceover (explains story beats)
+  - Silent Characters: NO character voice actors. Characters move lips
+    (`talk_lip_flap`) with dialogue subtitles appearing beneath/near the
+    speaker to show who said what.
+
+====================================================================
+PART A: EPISODE 01 ENVIRONMENTS (ONLY 3 BACKGROUNDS)
+====================================================================
+Build each background in 9:16 (1080x1920) with depth layers (Background,
+Midground, Foreground) so camera pans/zooms keep depth without distortion:
+
+1. `ENV_01_REDWATER_PATH_WATER`:
+   - Redwater village in Tanzania: dirt path, green grass and shrubs,
+     scattered village houses/trees in the distance, and a water spot /
+     bucket area where Mom fetches water.
+2. `ENV_02_VILLAGE_CINEMA`:
+   - Simple village cinema / screening spot: outdoor or open-sided
+     gathering space with a screen/projector glow and seating area where
+     young Helen pays to watch tech events instead of doing chores.
+3. `ENV_03_SCHOOL_CORNER`:
+   - Simple schoolyard or classroom corner: bench/desk, chalkboard/wall
+     backdrop, and open space where classmates bring Helen math problems
+     and broken watches.
+
+====================================================================
+PART B: SCENE-BY-SCENE BREAKDOWN (EPISODE 1)
+====================================================================
+
+--- SCENE 1 (0:00 - 0:16 | ~16s) ---
+Environment: `ENV_01_REDWATER_PATH_WATER`
+Characters: `mom_rose`, `helen_young`
+Visuals:
+  - Establish Redwater village in 9:16. Mom (`mom_rose`) walks/stands
+    with her water container/bucket in her plain everyday long house
+    dress and tied hair.
+  - Young Helen (`helen_young`) in her hoodie, tracksuit, and black-and-
+    brown ponytail dreads stands nearby, dodging chores with a slight grin.
+  - Lip-flap exchange with subtitles:
+    - [Subtitle - MOM]: "Helen, come help with the chores and water."
+    - [Subtitle - HELEN]: "In a minute, Mom! I have somewhere to be."
+Narrator VO:
+  - "In the village of Redwater in Tanzania, Helen grew up with her mom,
+    Rose. While chores piled up at home, Helen had zero interest in
+    staying behind."
+
+--- SCENE 2 (0:16 - 0:36 | ~20s) ---
+Environment: `ENV_02_VILLAGE_CINEMA`
+Characters: `helen_young`
+Visuals:
+  - Helen pays entry and watches a screen showing tech showcases/events
+    with wide, fascinated eyes.
+  - Visual thought/concept beat: Helen imagines building hardware from
+    scratch, writing software to run inside it, and assembling everything
+    together—even though at this age she does not yet know the words
+    "hardware" or "software," only that it is "tech."
+  - Lip-flap / subtitle beat:
+    - [Subtitle - HELEN]: "One day I'm building my own tech from scratch."
+Narrator VO:
+  - "Instead of doing chores, Helen spent money at the village cinema
+    watching tech events. She dreamed of building machines from scratch,
+    creating the programs inside them, and putting it all together—without
+    even knowing the terms hardware or software yet."
+
+--- SCENE 3 (0:36 - 0:58 | ~22s) ---
+Environment: `ENV_03_SCHOOL_CORNER`
+Characters: `helen_young` (plus simple background classmate silhouettes/props)
+Visuals:
+  - Helen sits solving math problems easily, then inspects a broken
+    wristwatch and clicks it back into working order.
+  - Classmates approach her strictly for two things: hard math problems
+    and broken watches. Helen shrugs/smiles—she assumes she is just
+    practicing consistently and somehow gets watch repairs right.
+  - Lip-flap exchange with subtitles:
+    - [Subtitle - CLASSMATE]: "Helen, can you check this math and fix my watch?"
+    - [Subtitle - HELEN]: "Yeah, pass it here—let's see."
+Narrator VO:
+  - "At school, Helen breezed through math and figured she only succeeded
+    from steady practice. Kids came to her for two reasons only: stuck
+    math problems and broken watches—which she somehow fixed every time."
+
+--- SCENE 4 (0:58 - 1:22 | ~24s) ---
+Environment: `ENV_01_REDWATER_PATH_WATER` (or `ENV_03_SCHOOL_CORNER` transition)
+Characters: `helen_young`, `mom_rose`
+Visuals:
+  - Helen grows slightly more certain of her tech obsession while still
+    not knowing the exact path ahead.
+  - Final beat sets up Grade 7 graduation and her wish for a laptop to
+    kick into Episode 2.
+  - Lip-flap / subtitle beat:
+    - [Subtitle - HELEN]: "I'm going to be a tech person—just wait."
+Narrator VO:
+  - "As Helen grew older, she knew she wanted to be a tech person, even
+    without knowing what that meant yet. And when Grade 7 graduation
+    arrived, she asked for one thing: a laptop."
