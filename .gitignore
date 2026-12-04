@@ -1,0 +1,11 @@
+# Ignored projects & agent files
+LUMEN/
+.agents/
+
+# Exclude exported videos & heavy renders across all projects
+RESULTS/
+**/RESULTS/
+*.mp4
+*.mov
+*.avi
+*.mkv
