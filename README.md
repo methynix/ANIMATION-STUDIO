@@ -2,7 +2,7 @@
 
 <img src="./assets/methynix-logo.png" alt="Methynix Logo" width="110" />
 
-# Methynix Animations — Source Archive
+# Methynix Animations - Source Archive
 
 **2D Moho 14 Pro character rigs, layered environments, episode scenes (`.moho`), scripts, references, and thumbnails.**
 
