@@ -1,6 +1,6 @@
-# Ignored projects & agent files
+# Ignored local projects & environments
 LUMEN/
-.agents/
+env/
 
 # Exclude exported videos & heavy renders across all projects
 RESULTS/
