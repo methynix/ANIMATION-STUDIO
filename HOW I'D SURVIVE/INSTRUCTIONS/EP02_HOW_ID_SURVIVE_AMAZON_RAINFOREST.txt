@@ -1,0 +1,116 @@
+HOW I'D SURVIVE THE AMAZON RAINFOREST
+Series: How I'd Survive (30-Day 2D Moho Survival Series)
+Format: 100% Original 2D Moho 14 Pro Animation (Zero Copyright Risk)
+Lead Character: HowIdSurvive_MC (Bald male, black hoodie, pink pants, simple boots, survival backpack)
+Wildlife & Threats: Rough sketched silhouettes ONLY (never full detailed rigs)
+Narrator: Single punchy fast-paced narrator VO (Andrew) + silent MC lip-flap (`talk_lip_flap`) + clean bottom subtitles
+Target Runtime: ~8:45 - 10:30 (Full 16:9 Episode) | ~1:50 - 2:20 (9:16 Vertical Teaser + Watch Full CTA)
+
+================================================================================
+REUSABLE ENVIRONMENTS & LIGHTING
+================================================================================
+1. BG_01_AMAZON_RIVERBANK        - Layered muddy bank, stalled wooden boat, murky olive-brown river, vines (Scenes 1, 2, 7, 9)
+2. BG_02_DENSE_JUNGLE_CANOPY     - Modular towering buttress trees, hanging lianas, broad ferns, dappled sunbeams (Scenes 3, 4)
+3. BG_03_JUNGLE_NIGHT_CAMP       - Darkened Amazon canopy, improvised raised vine/pole hammock bed, night shadow overlay + dim flashlight/moonlight rim (Scenes 5, 6)
+4. BG_04_ABANDONED_CAMP_CLEARING - Jungle ridge clearing, rising smoke, collapsed tarp shelter, crate with rusty radio & map, fresh boot prints (Scene 8)
+
+================================================================================
+SCENE-BY-SCENE BREAKDOWN & SCRIPT (9 SCENES)
+================================================================================
+
+[SCENE 1] OPEN-AND-CLOSE LOOP HOOK & INTRO (0:00 - 1:05)
+Environment: BG_01_AMAZON_RIVERBANK (Dusk green-gold -> humid midday rewind)
+Lines:
+1. [Narrator] "Everyone thinks a jaguar or a giant anaconda is what kills you in the Amazon. Wrong. The thing that almost ended me in five minutes... is smaller than my thumb."
+2. [Narrator] "One careless graze against a bright poison dart frog, and neurotoxins start shutting down your breathing before you even hit the mud. Don't swat it. Don't panic. Slide one boot back, slowly."
+3. [PAUSE 1.8s DEAD SILENCE -> RIVER SPLASH & PREDATOR BLINK]
+4. [MC] "Okay, cool—didn't touch the frog. Wait... why did the water just blink at me?! Yeah, let's rewind to how I even got dropped into the world's deadliest jungle."
+5. [REWIND WHOOSH -> SPUTTERING BOAT ENGINE]
+6. [Narrator] "Thirty minutes earlier, my tiny river skiff's outboard engine choked on muddy sediment, coughed black smoke, and drifted me onto a flooded riverbank with zero cell towers for fifty miles."
+7. [Narrator] "To make things worse, the Amazon traps heat at ninety-five degrees and ninety-nine percent humidity—which turns a heavy hoodie into a portable sauna."
+8. [MC] "My boat died in the Amazon. No Wi-Fi, 100% humidity, and I'm wearing a black hoodie. Great planning."
+
+[SCENE 2] FIRST MISTAKE (WATER & TOUCHING THINGS) (1:05 - 2:20)
+Environment: BG_01_AMAZON_RIVERBANK
+Lines:
+1. [Narrator] "Within ten minutes in rainforest heat, your body dumps sweat faster than you realize. That's when rookie mistake number one hits: dropping straight to your knees and drinking raw river water."
+2. [Narrator] "Look closer at that murky brown eddy. It's loaded with waterborne parasites, bacteria, candiru fish, and predators waiting for splashing fingers. One gulp gives you violent dehydration within six hours."
+3. [Narrator] "So you jerk your hand back, stand up lightheaded, and instinctively brace your arm against the nearest tree trunk to catch your balance—massive mistake number two."
+4. [Narrator] "In the Amazon, tree bark isn't wood—it's a multi-lane highway for bullet ants. One sting feels like taking a hot nail straight into bone and throbs for twenty-four straight hours."
+5. [MC] "Never drink raw river water, never lean on random trees. Basically, don't breathe too loud either."
+6. [Narrator] "Rule one in the rainforest: keep both hands off every trunk, vine, and leaf until your eyes clear it first. Assume everything crawling or blooming is armed."
+7. [Narrator] "And if you need moisture, hold tight—rainwater beats murky brown river parasites every single day of the week."
+
+[SCENE 3] THE CANOPY TRAP (GETTING LOST) (2:20 - 3:40)
+Environment: BG_02_DENSE_JUNGLE_CANOPY
+Lines:
+1. [Narrator] "Next classic mistake: trying to shortcut your way out. You look inland and think, 'If I just march straight in one direction, I'll eventually hit a road or village.' Spoiler: you won't."
+2. [Narrator] "Under a triple-layer Amazon canopy, nearly ninety-eight percent of direct sunlight gets blocked before hitting the forest floor. No sun angle, no horizon, no mountains—just walls of identical trunks."
+3. [Narrator] "Because almost every human has a slightly stronger dominant leg, walking without distant landmarks makes you drift silently into a slow curve. Twenty exhausting minutes later, you spot something familiar in the mud."
+4. [MC] "Did I just walk twenty minutes to meet my own shoe print? I'm officially lost."
+5. [Narrator] "You didn't cover half a mile—you burned a liter of sweat walking in a giant circle. Never bushwhack blind into deep jungle when you already have a natural highway behind you."
+6. [Narrator] "Even worse, tearing through thorn palms without a trail ruins your clothes and leaves open scratches that infect fast in hundred-percent humidity."
+
+[SCENE 4] SURVIVAL MODE PART 1 (WATER & DIRECTION) (3:40 - 5:10)
+Environment: BG_02_DENSE_JUNGLE_CANOPY -> Riverbank edge
+Lines:
+1. [Narrator] "Time to lock in and switch from panic to real jungle survival mode. Step one: clean hydration. Skip the muddy river and look up at broad, cup-shaped heliconia leaves or intact green bamboo."
+2. [Narrator] "After every tropical downpour, elevated leaves funnel clean rainwater away from ground parasites. Shake off any ants first, funnel the catch cleanly, or crack a fresh green bamboo segment for sterile trapped water."
+3. [Narrator] "Step two: real navigation. Scrape a quick directional arrow on a downed log so you never loop twice, then turn right back toward the golden rule of survival: follow moving water downstream."
+4. [Narrator] "Trickles feed creeks, creeks feed tributaries, and almost every fishing camp, ranger outpost, and cargo boat in the Amazon sits along a main river bend."
+5. [MC] "Rule 1: Follow the river downstream. People live near rivers. Jaguars also live near rivers, so... walk fast."
+6. [Narrator] "Stay ten feet up the drier bank edge—high enough to spot snakes and avoid sinking mud, close enough to keep the current in earshot and hear an engine the moment one passes."
+
+[SCENE 5] THE NIGHTFALL SHIFT (REAL HORROR) (5:10 - 6:40)
+Environment: BG_03_JUNGLE_NIGHT_CAMP
+Lines:
+1. [Narrator] "Near the equator, sunset doesn't give you a gentle warning—light drops like a slammed door in under twenty minutes. And the second night falls, the Amazon erupts."
+2. [MC] "Why does the Amazon get louder at night?! Who is having a party out here?!"
+3. [Narrator] "Cicadas, tree frogs, and night birds turn the canopy into a wall of static, masking anything stalking through the wet brush. First rule after dark: stop hiking immediately."
+4. [Narrator] "Walking blind at night means stepping onto camouflaged fer-de-lance vipers or snapping an ankle in root holes. Second rule: never, ever sleep directly on the wet jungle floor."
+5. [Narrator] "At ground level, army ants, wandering spiders, and heat-seeking vipers treat you like a warm buffet. Use your final daylight to wedge two stout poles between forked trunks and lash tough liana vines into a raised bed three feet off the dirt."
+6. [Narrator] "It's cramped, damp, and the mosquitoes still treat your bald head like an airport runway—but getting off the dirt eliminates ninety percent of lethal night encounters."
+7. [Narrator] "Pull your black hoodie hood tight over your ears, keep your boots off the ground, and save your flashlight battery for real emergencies."
+
+[SCENE 6] THE ENCOUNTER (STALKER IN THE DARK) (6:40 - 8:10)
+Environment: BG_03_JUNGLE_NIGHT_CAMP
+Lines:
+1. [Narrator] "Three in the morning, every frog and cricket around your camp cuts dead silent at the exact same second. Never ignore sudden silence in the rainforest—it means an apex predator just entered the clearing."
+2. [PAUSE 2.0s DEAD SILENCE -> LOW JAGUAR GROWL & HEARTBEAT]
+3. [Narrator] "Your dim flashlight catches two amber eyes hovering low between the ferns. A jaguar—the third-largest big cat on Earth, with a bite strong enough to punch straight through turtle shells."
+4. [Narrator] "Every terrified instinct in your body screams one word: sprint. Do NOT run. Sprinting triggers an automatic chase reflex, and you will never outrun a jaguar in dark brush."
+5. [MC] "Don't run, look big, don't blink... my legs are shaking so hard I'm vibrating."
+6. [Narrator] "Slide off the platform facing forward, never turn your back, flare your hoodie wide to double your silhouette, and back away in slow, deliberate steps. Refuse to act like prey, and most ambush cats back down into the dark."
+7. [Narrator] "Keep breathing slow, hold eye contact until the brush swallows those amber eyes, and only relax once you're thirty yards clear."
+
+[SCENE 7] THE RIVER CROSSING (ACTION / CHASE) (8:10 - 9:30)
+Environment: BG_01_AMAZON_RIVERBANK (Morning shallow tributary)
+Lines:
+1. [Narrator] "First gray light hits, and you push downstream again—until a wide, muddy tributary slices straight across your bank. You can't detour inland, so you have to cross."
+2. [Narrator] "Never wade knee-deep into blind brown water. Caimans lurk motionless near banks, stingrays bury in silt, and electric eels pack six hundred volts—enough to drop your legs mid-stream."
+3. [Narrator] "Pick a bridge of exposed rocks and heavy fallen timber instead. Halfway across, keep your knees bent and weight centered—until the log under your left boot twitches."
+4. [MC] "That log just moved! Logs aren't supposed to have teeth!"
+5. [Narrator] "When caiman jaws snap awake and eel ripples churn the shallows beneath you, freezing gets you dragged under. Commit forward, leap rock to rock, sprint up the far muddy bank, and don't look back until your boots hit dry roots."
+6. [Narrator] "Catch your breath on solid clay, shake the mud off your boots, and keep pushing downstream before afternoon storms flood the banks."
+
+[SCENE 8] THE TWIST (SMOKE ON THE HORIZON) (9:30 - 10:30)
+Environment: BG_04_ABANDONED_CAMP_CLEARING
+Lines:
+1. [Narrator] "Two hours later, mud-caked and running on fumes, you haul yourself up a steep jungle ridge—and spot the most welcome sight on Earth: thin gray smoke curling above the treetops."
+2. [Narrator] "Smoke means fire, fire means a camp, and a camp means radios, clean water, and a fast ticket out of this green maze. You sprint down into the clearing..."
+3. [PAUSE 1.8s DEAD SILENCE -> OMINOUS LOW DRONE]
+4. [MC] "Oh thank goodness, people! Wait... why is everything abandoned and why are there fresh boot prints?"
+5. [Narrator] "A half-collapsed tarp shelter still smoldering, a smashed rusty radio, a river map pinned to a crate—and fresh muddy boot treads heading fast into the deeper bush. Illegal logging or poaching camp, abandoned minutes ago."
+6. [Narrator] "Don't yell hello, and don't stick around to meet whoever owns those boots. Grab that river map, memorize the nearest main bend, and get back to open water immediately."
+7. [Narrator] "In remote jungle, surprise camps mean either desperate loggers or territorial poachers—neither wants an uninvited witness standing by their radio."
+
+[SCENE 9] ENDING (ESCAPE & CLIFFHANGER) (10:30 - 11:25)
+Environment: BG_01_AMAZON_RIVERBANK (Main river bend, late afternoon)
+Lines:
+1. [Narrator] "With the scavenged map, you cut straight down the ridge, dodge the final curtain of vines, and burst onto a wide main river bend right as late-afternoon sun breaks through the clouds."
+2. [Narrator] "Then—through the cicadas and river current—you hear the steady rhythmic thrum of a real outboard boat engine rounding the bend. You wave both arms like your life depends on it—because it does."
+3. [MC] "A boat! I survived the Amazon!"
+4. [PAUSE 1.8s DEAD SILENCE -> ANACONDA HISS STING]
+5. [MC] "Wait... why is that branch breathing?"
+6. [Narrator] "Thirty feet of heavy green anaconda coiled silent on the branch right above your hoodie, tongue tasting the air. Rule zero of the Amazon: never celebrate until both boots are inside the boat."
+7. [Narrator] "Hit subscribe—because if you thought the Amazon was brutal, wait until you see where Day Three drops me next."
