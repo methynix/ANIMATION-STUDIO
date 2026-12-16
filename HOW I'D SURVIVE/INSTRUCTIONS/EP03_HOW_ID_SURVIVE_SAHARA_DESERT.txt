@@ -1,0 +1,129 @@
+HOW I'D SURVIVE THE SAHARA DESERT (WITH ONLY ONE BOTTLE OF WATER)
+Series: How I'd Survive (30-Day 2D Moho Survival Series)
+Format: 100% Original 2D Moho 14 Pro Animation (Zero Copyright Risk)
+Lead Character: HowIdSurvive_MC (Bald male, black hoodie, pink pants, simple boots, survival backpack)
+Wildlife, Vehicles & Figures: Rough sketched silhouettes ONLY (never full detailed rigs)
+Narrator: Single punchy fast-paced narrator VO (Andrew, accelerated rate) + silent MC lip-flap (`talk_lip_flap`) + clean bottom subtitles
+Target Runtime: ~9:30 - 11:00 (Full 16:9 Episode) | ~1:55 - 2:15 (9:16 Vertical Teaser + Watch Full CTA)
+
+================================================================================
+REUSABLE ENVIRONMENTS & LIGHTING (4 LAYERED SETS)
+================================================================================
+1. BG_01_SAHARA_DUNES_DAY       - Layered rolling Sahara sand dunes + blazing white-hot sun + heat glare (reused via pans/crops/lighting shifts for Scenes 1, 2, 3, 7, 9)
+2. BG_02_SANDSTORM_OVERLAY      - Reusable swirling haboob dust/wind wall overlay layers dropped over BG_01 / BG_04 (Scenes 4 & 9)
+3. BG_03_SAHARA_NIGHT_STARS     - Deep indigo night-shifted Sahara dunes + starry sky (North Star / Orion) + rocky outcrop (Scenes 5 & 6)
+4. BG_04_ABANDONED_TRUCK_DUNE   - Half-buried rusted truck with missing engine + looping tire tracks across ridge (Scenes 8 & 9)
+
+================================================================================
+SCENE-BY-SCENE BREAKDOWN & SCRIPT (9 SCENES)
+================================================================================
+
+[SCENE 1] OPEN-LOOP HOOK & INTRO (0:00 - 1:05)
+Environment: BG_01_SAHARA_DUNES_DAY -> Snap to BG_03_SAHARA_NIGHT_STARS -> Rewind to BG_01_SAHARA_DUNES_DAY
+Lines:
+1. [MC] "I have one bottle of water left in the Sahara Desert... and the first thing I'm doing is NOT drinking it."
+2. [Narrator] "Wait—pouring out your last bottle of water in a hundred-and-twenty-degree desert sounds completely insane. Until you realize drinking warm water won't save you if your brain literally cooks inside your skull."
+3. [Narrator] "Soaking a strip of cloth around your neck and skull drops your core heat fast and buys your organs precious hours. Problem solved, right?"
+4. [SNAP TO PITCH-BLACK NIGHT -> FREEZING WIND]
+5. [MC] "Wait—okay, I survived the heat... so why am I literally freezing to death in the Sahara?! Let's rewind to how I got stranded out here."
+6. [REWIND WHOOSH -> SPUTTERING JEEP ENGINE]
+7. [Narrator] "Six hours earlier, my desert tour jeep snapped an axle twenty miles off the main dune track, belched white steam, and died completely—leaving me with zero cell bars and one single plastic bottle of water."
+8. [Narrator] "Even worse? Dry Sahara air hits fifty degrees Celsius by noon, and wearing matte-black fabric turns your upper body into a solar oven."
+9. [MC] "Stranded in the Sahara. One bottle of water. Wearing a black hoodie. Whoever designed my outfit hates me."
+
+[SCENE 2] FIRST MISTAKE (WALKING AT NOON) (1:05 - 2:20)
+Environment: BG_01_SAHARA_DUNES_DAY (Harsh noon glare + heat-wave mirage)
+Lines:
+1. [Narrator] "Panic makes people do the worst thing possible in a desert: pick a random direction and start marching straight across soft sand at midday."
+2. [Narrator] "At peak noon sun, hiking burns nearly a liter of sweat every single hour. Every step up a loose dune slips backward half a foot, spiking your heart rate while your single bottle sloshes down to half."
+3. [Narrator] "Worst of all, dry desert air evaporates sweat the instant it hits your skin—so you don't even feel soaked while your blood thickens and cramps start locking up your calves."
+4. [Narrator] "Twenty minutes in, your vision blurs, your tongue feels like sandpaper, and then—shimmering across the basin ahead—you spot pure salvation."
+5. [MC] "A lake! I'm saved! ...No, that's just hot air lying to my face."
+6. [Narrator] "An inferior mirage. Superheated sand bends sky light upward so it ripples like blue water—luring exhausted travelers miles deeper into nowhere before vanishing into dry dust."
+7. [Narrator] "Every wasted yard at midday trades water you cannot replace for zero progress. When the sun owns the sky, movement is a death sentence."
+8. [Narrator] "Stop walking right now, drop your pack before dizziness drops you, and switch your brain into cold survival math."
+
+[SCENE 3] SURVIVAL MODE PART 1 (SHADE & WATER MATH) (2:20 - 3:45)
+Environment: BG_01_SAHARA_DUNES_DAY (Dune shadow + rock overhang)
+Lines:
+1. [Narrator] "Lock in. Step one in Sahara survival: stop burning sweat under open sun and hunt for shade immediately—a wind-carved rock overhang or the steep shaded slipface of a high dune."
+2. [Narrator] "Surface sand cooks above seventy degrees Celsius, hot enough to blister bare palms. Scoop away the top eight inches of baked crust, and the sand underneath feels noticeably cooler against your legs."
+3. [Narrator] "Trench down in that shade, keep your boots and black hoodie on—yes, loose layers actually block direct UV rays and slow sweat evaporation—and guard every drop in that bottle."
+4. [Narrator] "Never ration water down to zero while passing out, and never chug it in one panic gulp. People have literally died in the desert with half-full bottles still strapped to their packs."
+5. [Narrator] "Take small, deliberate sips swished slowly across your mouth, and lock your lips shut between breaths."
+6. [MC] "Rule 1: Never walk in the daytime. Rule 2: Stop mouth-breathing like a dog—you're leaking water."
+7. [Narrator] "Breathing through your nose recaptures warm moisture in your nasal passages instead of venting vapor into dry desert air. And keep your mouth closed—talking burns fluids faster than sitting silent."
+8. [Narrator] "Rest low, keep your head wrapped lightly against reflected glare, and wait out the afternoon furnace until the horizon cools."
+
+[SCENE 4] THE SANDSTORM (ACTION & TENSION) (3:45 - 5:10)
+Environment: BG_01_SAHARA_DUNES_DAY + BG_02_SANDSTORM_OVERLAY
+Lines:
+1. [Narrator] "Around four in the afternoon, the air goes eerily heavy—and across the southern ridge, a mile-high brown wall charges straight toward you at forty miles an hour. A Sahara haboob."
+2. [Narrator] "Outrunning a sandstorm on foot is impossible. Within seconds, blowing quartz grit strips exposed skin like sandpaper and drops visibility to less than three feet."
+3. [Narrator] "Do NOT stand tall and fight the wind. Drop immediately onto the leeward side of a solid dune ridge with your back pressed into the storm."
+4. [Narrator] "Keep your survival pack tucked tight against your chest so wind-blown sand doesn't bury your gear, and mark the storm's compass angle before the sky vanishes."
+5. [Narrator] "Yank that black hoodie tight over your nose, mouth, and ears, tuck your chin into your chest, and shield your eyes—for once, heavy dark cotton is pure armor."
+6. [MC] "Finally, this black hoodie is actually useful for something!"
+7. [ROARING SANDSTORM -> MUFFLED CLOTH SILENCE]
+8. [Narrator] "Breathe slowly through the fabric weave so fine silica dust stays out of your lungs, keep one hand anchored on your water bottle, and ride out the roar without shifting blind into open dunes."
+9. [Narrator] "Twenty brutal minutes later, the howling wall blows past—leaving your hood caked in dust, your ears ringing, and the sun dropping fast toward the horizon."
+
+[SCENE 5] THE NIGHTFALL SHIFT (FREEZING COLD) (5:10 - 6:35)
+Environment: BG_03_SAHARA_NIGHT_STARS (Deep indigo night + starfield)
+Lines:
+1. [Narrator] "This is the shock nobody warns you about. Dry desert sand holds almost zero moisture, and with zero clouds overhead to trap daytime warmth, all that heat rockets straight into space the second the sun sets."
+2. [Narrator] "Temperatures plunge thirty-five degrees in a couple of hours—turning a deadly oven into a near-freezing wind tunnel."
+3. [MC] "Five hours ago I was roasting like chicken. Now my toes are ice cubes. Make up your mind, Sahara!"
+4. [Narrator] "Here is the silver lining: shivering burns energy fast, so now—not noon—is your window to cover real miles. Moving at a steady pace keeps your core warm without sweating out your precious final ounces of water."
+5. [Narrator] "Wait—don't guess your path in dark dunes or you'll walk in circles just like every lost hiker. Look straight up at the desert sky: zero light pollution means crystal-clear stars."
+6. [Narrator] "Find the Big Dipper's two pointer stars to lock onto Polaris, the North Star, or track Orion rising east and sweeping west across the night horizon."
+7. [Narrator] "Even better, align two distant stars or a jagged dune silhouette right below your guide star so you don't crank your neck staring upward while tripping over loose sand."
+8. [Narrator] "March straight toward that landmark, and re-check your sky compass every ten minutes so dunes never steer you sideways."
+
+[SCENE 6] THE ENCOUNTER (DESERT HAZARDS) (6:35 - 7:50)
+Environment: BG_03_SAHARA_NIGHT_STARS (Rocky outcrop)
+Lines:
+1. [Narrator] "Three hours into your night march, your calves burn from climbing endless sand ridges, so you pause beside a dark sandstone outcrop to catch your breath."
+2. [Narrator] "Rookie mistake in the dark: slapping your bare hand onto a rock ledge—or stepping blind beside warm stone—without checking first. Desert predators don't hunt at noon; they own the night."
+3. [PAUSE 2.0s DEAD SILENCE -> VIPER HISS & SCORPION SKITTER]
+4. [Narrator] "Half an inch from your knuckles, a camouflaged horned viper shifts its scales against the sand—while right beside your left boot, a pale deathstalker scorpion raises its curved stinger."
+5. [MC] "Even the sand has fangs out here?! I'm never sitting down again."
+6. [Narrator] "Freeze immediately. Both vipers and scorpions strike movement, not statues. Pull your hand back slow, keep your boots zipped tight, and step carefully onto open flat sand where nothing can hide."
+7. [Narrator] "And if you ever stop to rest for an hour before dawn, always check underneath flat stones and inspect inside both boots with a dim light—scorpions love crawling into warm dark leather overnight."
+8. [Narrator] "Never reach into rock crevices blind, stay alert on every step, and keep moving steady until the eastern sky starts glowing."
+
+[SCENE 7] THE WATER TRICK (MORNING DEW) (7:50 - 9:05)
+Environment: BG_01_SAHARA_DUNES_DAY (Golden sunrise lighting shift)
+Lines:
+1. [Narrator] "First pale gold light breaks over the Sahara—and you've got one huge problem left: shake your plastic bottle, and only two shallow swallows remain inside."
+2. [Narrator] "Don't wait for noon heat to steal your last survival edge. That freezing desert night actually left behind a tiny gift on smooth stone surfaces and dry valley scrub: morning dew."
+3. [Narrator] "For twenty minutes before direct sunlight burns it off, drag a clean corner of cloth across cool shaded rocks and sparse desert grass in a dry wadi riverbed, then wring every cold drop straight into your bottle cap."
+4. [Narrator] "Every single capful buys extra minutes of clear thinking. Just make sure you wipe off dusty grit first—you want clean condensation, not wet mud."
+5. [Narrator] "It won't fill a gallon jug, and it's definitely not bottled spring water—but those extra ounces keep your blood flowing and your brain sharp for one more push."
+6. [MC] "It tastes like dusty rock juice... 10 out of 10, Michelin star."
+7. [Narrator] "And notice why you're still checking that dry riverbed: ancient flood channels often lead toward oasis wells, nomad trails, or backcountry tracks—and at sunrise, shadows make distant landmarks pop."
+8. [Narrator] "Climb the tallest dune crest beside the wadi right now while the air is cool and scan the entire desert floor."
+
+[SCENE 8] THE TWIST (TRACKS IN THE SAND) (9:05 - 10:15)
+Environment: BG_04_ABANDONED_TRUCK_DUNE
+Lines:
+1. [Narrator] "Halfway up the massive ridge, your boots kick through loose crest sand—and you freeze. Cutting clean across the golden basin below are unmistakable, deep rubber tire tracks."
+2. [Narrator] "Tire tracks mean off-road vehicles, engines, spare water cans, and real human beings. Heart pounding, you slide down the dune face and sprint along the twin ruts..."
+3. [Narrator] "Fifty yards... a hundred yards... the tracks bend sharply around a wind-scoured ridge, loop back across the flats, and end abruptly at a massive steel bumper sticking out of the sand."
+4. [PAUSE 1.8s DEAD SILENCE -> WIND WHISTLE]
+5. [MC] "Tire tracks! People! ...Wait. Those are the tracks of a guy who was just as lost as me."
+6. [Narrator] "A half-buried, rusted expedition truck—hood popped open, engine block stripped clean, tires half-swallowed by drift sand. No driver, no radio, no water jugs left inside."
+7. [Narrator] "It's the classic desert gut-punch: mistaking a forgotten wreck for active rescue. Panic right here burns the rest of your hydration in five minutes flat."
+8. [Narrator] "Most people would collapse right beside that bumper and give up. Don't. Even a dead wreck in the Sahara holds one piece of survival gold bolted right onto the door."
+
+[SCENE 9] ENDING (RESCUE & CLIFFHANGER) (10:15 - 11:15)
+Environment: BG_04_ABANDONED_TRUCK_DUNE + BG_02_SANDSTORM_OVERLAY
+Lines:
+1. [Narrator] "Grab the rusted driver's door, wrench that side-view mirror clean off its bracket, and angle the glass toward the blazing morning sun."
+2. [Narrator] "A signal mirror bounce flashes sunlight over ten miles across flat desert—hundreds of times brighter than waving arms or yelling into empty wind. Form a V with two fingers, aim at the horizon, and sweep the beam steady."
+3. [Narrator] "One minute... two minutes... then—tiny against the far heat shimmer—a dark sketched convoy kicks up dust and turns straight toward your glint."
+4. [MC] "They saw my mirror! I survived the Sahara!"
+5. [PAUSE 1.8s DEAD SILENCE -> DEEP RUMBLE]
+6. [Narrator] "Wait—why is the horizon behind that rescue truck turning pitch-brown and swallowing the morning sun?"
+7. [MC] "Wait... is that another sandstorm? Bro, drive faster!"
+8. [Narrator] "Never celebrate until your boots are inside the cab with the doors locked. Hit subscribe—because tomorrow's survival challenge drops me somewhere even deadlier."
