@@ -1,0 +1,115 @@
+HOW I'D SURVIVE CECOT (EL SALVADOR'S MEGA PRISON)
+Series: How I'd Survive (30-Day 2D Moho Survival Series)
+Format: 100% Original 2D Moho 14 Pro Animation (Zero Copyright Risk)
+Lead Character: HowIdSurvive_MC (Bald male, black hoodie, pink pants, simple boots — upgraded smooth-joint continuous arms & legs; backpack hidden inside prison)
+Secondary Figures: Sketched guards & inmates ONLY (rough lightweight silhouettes — zero full rigs)
+Narrator: Single fast-paced energetic narrator VO (Andrew, accelerated snappy rate) + silent MC lip-flap (`talk_lip_flap`) + clean bottom subtitles
+Target Runtime: ~6:50 - 7:20 (Full 16:9 Episode — STRICTLY UNDER 8:00) | ~1:50 - 2:10 (9:16 Vertical Teaser + Watch Full CTA)
+
+================================================================================
+REUSABLE ENVIRONMENTS & LIGHTING (4 CLEAN GEOMETRIC MOHO SETS)
+================================================================================
+1. BG_01_CECOT_MASSIVE_CELL   - Stacked 4-tier bare metal bunks, steel cell bars, stark white-and-grey concrete walls, blinding 24/7 overhead fluorescent banks (reused via varied framing/angles for Scenes 1, 2, 3, 4, 7)
+2. BG_02_CONCRETE_HALLWAY     - Long sterile concrete corridor in perspective, high fluorescent strips, heavy cell-block bars (Scene 5)
+3. BG_03_DARK_ISOLATION_DOOR  - High-contrast shadowed concrete wall with heavy dark steel punishment-cell door and pitch-black interior pinhole light shaft (Scene 6)
+4. BG_04_PRISON_OUTER_GATE    - Massive steel fortress outer gates opening from stark concrete yard into warm natural daylight sky (Scene 1 intake & Scene 8 exit cliffhanger)
+
+================================================================================
+SCENE-BY-SCENE BREAKDOWN & SCRIPT (8 SCENES | ~7:00 TOTAL)
+================================================================================
+
+[SCENE 1] OPEN-LOOP HOOK & INTAKE (0:00 - 0:50)
+Environment: BG_01_CECOT_MASSIVE_CELL -> Rewind -> BG_04_PRISON_OUTER_GATE (Intake) -> BG_01_CECOT_MASSIVE_CELL
+MC Actions: Squinting hard under blinding white light, raising both hands smoothly over eyes -> pulls hoodie collar up over face -> freezes instantly at steel bar clang -> rewind spin -> walks through massive concrete intake gate looking around with dry smirk.
+Lines:
+1. [MC] "Everyone thinks the scariest part of the world's toughest mega-prison is the dark dungeons. Wrong. In here, the lights NEVER turn off—24 hours a day."
+2. [Narrator] "Blinding white floodlights blast every concrete corner of El Salvador's CECOT mega-prison nonstop. No switches, no dimmers, zero night."
+3. [MC] "Easy fix, right? Just pull the black hoodie up over my eyes and nap."
+4. [SFX: HEAVY METALLIC BAR CLANG -> SKETCHED GUARD TAPS BARS]
+5. [MC] "Wait—I can't even cover my face?! And why are there eighty people packed in one room with zero mattresses?! Let's rewind to how I ended up trying to survive CECOT."
+6. [SFX: REWIND WHOOSH -> HEAVY STEEL GATE SLAM]
+7. [Narrator] "Welcome to CECOT—a forty-thousand-capacity concrete fortress designed to strip away every comfort on earth. At intake, they confiscate your phone, ban all visitors, and hand down iron rules. Somehow I kept my black hoodie and pink pants, which already feels like a glitch."
+8. [MC] "No phone, no visitors, no mattresses, and blinding stadium lights. Worst Airbnb ever."
+
+[SCENE 2] FIRST MISTAKE (EYE CONTACT & TALKING) (0:50 - 1:45)
+Environment: BG_01_CECOT_MASSIVE_CELL (Wide cell block with sketched inmate silhouettes on stacked bunks)
+MC Actions: Walks in cheerfully, raises hand to wave politely, makes direct eye contact -> camera punches tight as sketched silhouettes slowly turn -> freezes awkwardly -> drops gaze straight to concrete floor, folds arms calmly, backs toward an empty bunk edge.
+Lines:
+1. [Narrator] "The steel cell gate locks behind you, and eighty pairs of eyes clock your arrival instantly. Here is the fastest rookie mistake you can make inside a maximum-security block: acting like you're at a friendly meetup."
+2. [Narrator] "You try being polite—flash a casual wave, crack a nervous smile, and hold direct eye contact across the bunk aisle."
+3. [SFX: 2.0s SUDDEN DEAD SILENCE + LOW OMINOUS DRONE]
+4. [Narrator] "The entire room goes dead quiet. Every sketched silhouette stops moving and turns slowly in your direction. In a high-tension mega-prison, staring isn't polite—it reads like a challenge or a target."
+5. [MC] "Note to self: nobody here wants to be friends. Look at the floor. Become furniture."
+6. [Narrator] "Drop your eyes immediately—not panicked, just neutral. Close your mouth, stop volunteering small talk, and never ask personal questions about why anyone is in here."
+7. [Narrator] "Rule number one of surviving CECOT: blending into the concrete keeps you out of conflicts you cannot win. Speak only when a guard gives a direct order, claim zero extra space, and stay completely invisible."
+
+[SCENE 3] THE 24/7 LIGHT & METAL BUNK TRAP (1:45 - 2:45)
+Environment: BG_01_CECOT_MASSIVE_CELL (Close-to-medium on 4-tier bare steel bunk + harsh white fluorescent glare overlay)
+MC Actions: Climbs/sits onto bare steel bunk, lies down trying to get comfortable -> shivers on freezing steel -> squints under glaring overhead bulbs -> tosses and turns restlessly, sits upright rubbing temples in dazed exhaustion.
+Lines:
+1. [Narrator] "Survival problem number two hits harder than any punch: sleep deprivation. Look closely at those four-tier bunks—bare galvanized steel slabs with zero mattresses, zero pillows, and zero blankets."
+2. [Narrator] "Lie down on naked metal and it pulls heat straight out of your ribs and hips within ten minutes. Every time you shift an inch, the whole steel frame rings like a tuning fork."
+3. [Narrator] "Now stack blinding twenty-four-seven fluorescent banks right over your face. You aren't allowed to hide under your hoodie, and even squeezed-shut eyelids glow bright orange under stadium-strength LEDs."
+4. [SFX: HARSH FLUORESCENT BUZZ SWELL]
+5. [Narrator] "Without a single window or sunset, your internal clock snaps in half. Hours melt together. Is it two in the afternoon, or two in the morning? Your brain literally can't tell anymore."
+6. [MC] "Is it Tuesday? Is it midnight? Why can I hear the lightbulbs humming in my teeth?!"
+7. [Narrator] "Fighting the light with panic only spikes cortisol and burns out your sanity faster. If you let the glare break your focus, you'll make a sloppy mistake—and in here, sloppy mistakes cost everything."
+
+[SCENE 4] SURVIVAL MODE (MENTAL ROUTINE) (2:45 - 3:45)
+Environment: BG_01_CECOT_MASSIVE_CELL (Floor space beside bunk + clean geometric concrete backdrop)
+MC Actions: Stands up decisively, squares shoulders -> performs calm rhythmic box breathing (chest rise/fall) -> drops smoothly into controlled bodyweight push-ups & arm/leg stretches -> sits calmly eating plain scoop rations from a simple plastic tray with zero complaint -> calm upright posture.
+Lines:
+1. [Narrator] "Time to lock in. When an environment is engineered to scramble your mind, you fight back with the one thing nobody can confiscate: strict mental routine."
+2. [Narrator] "First, stop staring at the ceiling lights and stop counting random minutes. Anchor your nervous system with slow four-second box breathing—four seconds in, four hold, four out—dropping your heart rate out of fight-or-flight."
+3. [Narrator] "Next, burn off nervous energy quietly. No loud grunting, no flexing for attention—just clean, silent bodyweight push-ups and controlled stretching right in your narrow square of concrete so your joints don't lock up from sleeping on bare metal."
+4. [Narrator] "When plain rations arrive—simple rice, beans, and tortillas with zero silverware—you eat every calorie calmly without complaining. Fuel keeps your judgment sharp and your temper flat."
+5. [MC] "In a place designed to break your brain, routine is armor. Breathe, stretch, eat, stay invisible."
+6. [Narrator] "Zero ego, zero drama, zero wasted motion. Turn survival into a quiet daily checklist—because the real stress test happens the moment those cell bars slide open."
+
+[SCENE 5] THE 30-MINUTE HALLWAY TENSION (3:45 - 4:45)
+Environment: BG_02_CONCRETE_HALLWAY (Stark wide concrete corridor + heavy sketched guard silhouettes)
+MC Actions: Steps out into corridor as heavy gate clangs -> walks slowly in controlled posture keeping eyes forward -> sudden shouting/clatter erupts off-side -> MC halts smoothly, steps cleanly back against concrete wall, arms down, frozen completely still like a statue until tension clears.
+Lines:
+1. [Narrator] "Twenty-three and a half hours a day happen inside that packed cage. You get exactly thirty minutes outside in the main concrete hallway—under tight watch from heavily equipped sketched guards."
+2. [Narrator] "Every footstep echoes off naked walls. You walk steadily, keep hands visible at your sides, and stay well clear of every crowd cluster."
+3. [SFX: SUDDEN CLATTER + DISTANT SHOUTING + POUNDING HEARTBEAT]
+4. [Narrator] "Then—two feet down the corridor—a sudden commotion breaks out. Shouting echoes off concrete, metal clatters, and guard boots sprint straight toward the noise."
+5. [Narrator] "Instinct tells most people to rubberneck, step closer, or jump back fast. Wrong move. Sudden motion makes you look involved, and staring pulls you straight into the blast radius."
+6. [MC] "Rule 2: If chaos starts two feet away, you didn't see it, you didn't hear it, you're a statue."
+7. [Narrator] "Step smoothly against the concrete wall, lock your hands open in plain sight, keep your chin level, and freeze completely still. Let the guards handle the hallway in seconds while you stay invisible and untouched."
+
+[SCENE 6] THE ISOLATION THREAT (THE DARK CELL) (4:45 - 5:45)
+Environment: BG_03_DARK_ISOLATION_DOOR (High-contrast concrete corridor -> heavy black iron isolation door -> pitch-black pinhole cutaway)
+MC Actions: Stands quietly near corridor wall watching a sketched inmate silhouette get escorted past by two sketched guards -> heavy iron door swings shut with echoing boom -> MC eyes widen, leans slightly, shakes head in dry realization, smooth posture snap to model behavior.
+Lines:
+1. [Narrator] "Right before your thirty minutes wrap up, the hallway clears—and two sketched guards march a figure straight past you toward the end of the wing."
+2. [Narrator] "That heavy dark steel door isn't another crowded cell. That is the isolation punishment room—reserved for anyone who breaks the rules or starts a fight."
+3. [SFX: HEAVY IRON DOOR SLAM + ECHOING FOOTSTEPS]
+4. [Narrator] "Inside, it is the complete opposite extreme of the main block: zero lights, pitch-black solid concrete, one bare concrete slab, and a single tiny pinhole in the ceiling just to remind you air still exists—for up to fifteen straight days."
+5. [Narrator] "No voices, no daylight, no sound except your own pulse bouncing off dark walls. One hot-headed reaction in the hallway trades nonstop blinding glare for nonstop sensory blackout."
+6. [MC] "So my options are 'surface of the sun' or 'bottom of the ocean.' Yeah, I'm behaving."
+7. [Narrator] "Watching that steel bolt slide shut kills every ounce of stubbornness left in your body. Keep your head cool, follow every single instruction to the letter, and never give anyone a reason to open that dark door."
+
+[SCENE 7] THE TWIST (TIME DISTORTION) (5:45 - 6:35)
+Environment: BG_01_CECOT_MASSIVE_CELL (Stark white glare + roll call at steel bars)
+MC Actions: Sitting exhausted on metal bunk counting on fingers proudly -> stands up as sketched guard taps clipboard at bars -> freezes mid-smile -> snappy zoom on shocked wide-eyed expression -> slumps shoulders dramatically in disbelief.
+Lines:
+1. [Narrator] "Back inside the blinding white cell, your routine is working. You've pushed through the metal bunk, dodged every trap, stayed invisible in the hallway, and kept your sanity locked tight."
+2. [Narrator] "Exhausted down to your bones, you count your stretches, rations, and restless naps and feel a quiet surge of pride—you've easily survived a full seven-day week inside CECOT."
+3. [Narrator] "Then a sketched guard walks up to the bars for roll call, taps the clipboard, and calls out the exact date aloud."
+4. [SFX: COMEDIC RECORD SCRATCH -> DROP TO DEADPAN SILENCE]
+5. [MC] "Wait... it's only been TWO DAYS?! My brain aged four years in forty-eight hours!"
+6. [Narrator] "That is the real psychological weapon of twenty-four-seven lighting. With zero sunrise or nightfall to separate one day from the next, human time perception stretches like taffy—making forty-eight hours feel like an entire week."
+7. [Narrator] "Even when you follow every survival rule perfectly, the hardest fight inside a mega-prison isn't muscle—it's winning the war inside your own head until the exit gate finally opens."
+
+[SCENE 8] ENDING (EXIT & CLIFFHANGER) (6:35 - 7:15)
+Environment: BG_04_PRISON_OUTER_GATE (Massive steel gates swinging open -> warm golden-blue natural daylight shift)
+MC Actions: Heavy steel outer gate rolls open -> steps boldly out into warm sunlight -> throws arms wide and inhales deeply with huge relieved grin -> reaches into pocket as phone buzzes -> holds phone up squinting at glowing map pin -> shocked expression freeze on comedic sting!
+Lines:
+1. [SFX: MASSIVE STEEL GATE SLIDE OPEN -> WARM NATURAL DAYLIGHT SHIFT]
+2. [Narrator] "At last, the massive outer steel gates roll open—and for the first time since entering CECOT, real, warm, natural sunlight hits your face."
+3. [MC] "Fresh air! Normal sunlight! No buzzing ceiling bulbs! I survived CECOT!"
+4. [Narrator] "You step past the concrete fortress, grab your phone back from intake, inhale ten lungs of sweet freedom, and finally—two bars of signal flicker back on."
+5. [SFX: PHONE BUZZ + NOTIFICATION PING -> MUSIC CUTS TO COMEDIC STING]
+6. [Narrator] "Before you can even call a ride, a brand-new survival map pin drops straight onto your screen—covered in solid white ice."
+7. [MC] "Wait... why is my GPS pointing at Antarctica?! I'm STILL in a black hoodie and pink pants!"
